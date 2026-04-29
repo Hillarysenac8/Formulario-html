@@ -1,0 +1,64 @@
+*{
+    margin: 0; /* Remover as margens e padrões */
+    padding: 0; /* Remover os espaçamentos internos */
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte padrão */
+    background-color:rgb(173, 210, 243); /* Define a cor de fundo */
+    display: flex; /* Ativa o flex box da pagina */
+    justify-content: center; /* Centralizar em horizontal */
+    align-items: center; /* Centralizar verticalmente */
+    height: 100vh;  /* Altura total da tela */
+}
+form{
+    background-color: rgb(76, 96, 185);
+    padding: 25px; /* Espaçamento interno dentro do formulario */
+    border-radius: 10px; /* Arredondar as bordas do formulario */
+    width: 350px;
+    box-shadow: 0 4px 10px black; /* Sombra suave */
+}
+h1{
+    text-align: center; /* Alinhamento ao centro */
+    font-size: 30px; /* Alterar o tamanho da fonte do título */
+    margin-bottom: 20px; /* Espaço abaixo */
+    color: aliceblue; /* Cor do título */
+}
+label{
+    font-weight: bold; /* Deixa em negrito */
+    display: block; /* Faz a label ocupar toda linha */
+    margin-top: 10px; /* Adicionar espaçamento acima */
+    margin-bottom: 4px; /* Adicionar espaçamento abaixo */
+    color: aliceblue; /* Definir a cor */
+}
+input{
+    width: 100%;
+    padding: 5px;
+    border: 1px cornsilk ;
+    outline: none;
+    border-radius: 5px;
+    margin-bottom: 5px;
+
+}
+#Entrar{
+    background-color:rgb(153, 195, 234);
+    color: rgb(2, 8, 11);
+    width: 200px;
+    padding: 10px;
+    width: 50%;
+    font-weight: bold;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+
+}
+#Entrar:hover{
+    background-color: rgb(5, 60, 99);
+    color: rgb(250, 252, 252);
+
+
+}
